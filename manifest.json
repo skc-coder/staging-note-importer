@@ -1,0 +1,8 @@
+{
+  "package": "staging_note_importer",
+  "name": "Staging Note Universal Importer",
+  "version": "1.0.0",
+  "author": "User",
+  "min_point_version": 54,
+  "homepage": ""
+}

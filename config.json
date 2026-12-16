@@ -1,0 +1,8 @@
+{
+  "staging_notetype_name": "Staging Queue",
+  "payload_field_name": "Payload",
+  "log_field_name": "StatusLog",
+  "auto_run_after_sync": true,
+  "show_popup_on_sync": true,
+  "default_html": true
+}
